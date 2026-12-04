@@ -190,9 +190,6 @@ h2 { line-height: 1.06; }
 .hero-slide img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-slide:after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(7,14,25,.72)); pointer-events: none; }
 .hero-slide figcaption { position: absolute; z-index: 2; left: 32px; bottom: 28px; color: #fff; font: 700 clamp(20px, 2.8vw, 32px)/1.1 "Manrope", sans-serif; letter-spacing: -.035em; }
-.hero-slide-watermark { position: absolute; z-index: 3; right: 30px; bottom: 78px; width: 124px; height: 124px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border: 1px solid rgba(238,226,200,.85); border-radius: 50%; background: rgba(11,20,35,.62); color: var(--gold-pale); text-align: center; text-transform: uppercase; letter-spacing: .11em; line-height: 1.25; transform: rotate(7deg); backdrop-filter: blur(7px); }
-.hero-slide-watermark strong { font: 800 28px/1 "Manrope", sans-serif; letter-spacing: -.06em; }
-.hero-slide-watermark span { font-size: 8px; }
 .slider-arrow { position: absolute; z-index: 4; top: 50%; width: 46px; height: 46px; display: grid; place-items: center; transform: translateY(-50%); border: 1px solid rgba(255,255,255,.5); border-radius: 50%; background: rgba(11,20,35,.48); color: #fff; font: 300 32px/1 Arial,sans-serif; cursor: pointer; backdrop-filter: blur(6px); transition: background .2s, transform .2s; }
 .slider-arrow:hover { background: rgba(11,20,35,.82); transform: translateY(-50%) scale(1.05); }
 .slider-previous { left: 20px; }
@@ -215,9 +212,6 @@ h2 { line-height: 1.06; }
   .hero-slider { aspect-ratio: 4 / 3; min-height: 0; margin-bottom: 22px; border-radius: 15px; }
   .hero-slide img { object-position: center; }
   .hero-slide figcaption { left: 18px; bottom: 18px; font-size: 21px; }
-  .hero-slide-watermark { right: 16px; bottom: 62px; width: 90px; height: 90px; }
-  .hero-slide-watermark strong { font-size: 21px; }
-  .hero-slide-watermark span { font-size: 6px; }
   .slider-arrow { width: 38px; height: 38px; font-size: 27px; }
   .slider-previous { left: 10px; }
   .slider-next { right: 10px; }
@@ -234,6 +228,5 @@ h2 { line-height: 1.06; }
 @media (max-width: 420px) {
   .hero-inner { padding-top: 48px; }
   .hero-slider { aspect-ratio: 1 / 1; }
-  .hero-slide-watermark { width: 82px; height: 82px; right: 12px; bottom: 58px; }
 }
 
