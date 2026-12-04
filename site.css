@@ -112,6 +112,7 @@ h2 { line-height: 1.06; }
 .site-footer { background: #0a1220; }
 .footer-grid { gap: 50px; }
 .footer-brand img { max-width: 176px; }
+.industrial-page .footer-brand img { filter: brightness(0) invert(1); }
 .footer-bottom { border-color: rgba(255,255,255,.1); }
 
 @media (max-width: 1050px) {
