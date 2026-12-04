@@ -34,8 +34,8 @@
   </div>
   <div class="container nav-wrap">
     <a class="brand" href="index.html" aria-label="Vishwarupa Chemicals home"><img src="img/logo.png" alt="Vishwarupa Chemicals logo"></a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span></button>
-    <nav aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+    <nav id="site-navigation" aria-label="Main navigation">
       <ul class="nav-links">
         <li><a href="index.html" >Home</a></li>
         <li><a href="index2.html" >VC Gold Products</a></li>
@@ -150,12 +150,14 @@
     toggle.addEventListener('click', () => {
       const expanded = toggle.getAttribute('aria-expanded') === 'true';
       toggle.setAttribute('aria-expanded', String(!expanded));
+      toggle.setAttribute('aria-label', expanded ? 'Open navigation menu' : 'Close navigation menu');
       nav.classList.toggle('is-open', !expanded);
       document.body.classList.toggle('menu-open', !expanded);
     });
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
       nav.classList.remove('is-open');
       toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open navigation menu');
       document.body.classList.remove('menu-open');
     }));
   }

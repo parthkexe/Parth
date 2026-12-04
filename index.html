@@ -38,11 +38,11 @@
       <img src="img/text%20logo.png" alt="Vishwarupa Chemicals text logo">
     </a>
 
-    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
-      <span></span><span></span>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span></span><span></span><span></span>
     </button>
 
-    <nav aria-label="Main navigation">
+    <nav id="site-navigation" aria-label="Main navigation">
       <ul class="nav-links">
         <li><a href="index.html" aria-current="page">Industrial Chemicals</a></li>
         <li><a href="index2.html">VC Gold Products</a></li>
@@ -377,6 +377,7 @@
       const expanded = toggle.getAttribute('aria-expanded') === 'true';
 
       toggle.setAttribute('aria-expanded', String(!expanded));
+      toggle.setAttribute('aria-label', expanded ? 'Open navigation menu' : 'Close navigation menu');
       nav.classList.toggle('is-open', !expanded);
       document.body.classList.toggle('menu-open', !expanded);
     });
@@ -385,6 +386,7 @@
       link.addEventListener('click', () => {
         nav.classList.remove('is-open');
         toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation menu');
         document.body.classList.remove('menu-open');
       });
     });
