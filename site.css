@@ -30,6 +30,7 @@ h2 { line-height: 1.06; }
 .topline { background: #0b1423; }
 .nav-wrap { min-height: 78px; }
 .brand img { max-width: 192px; max-height: 52px; }
+.industrial-brand img { max-width: 280px; max-height: 42px; }
 .nav-links { gap: 34px; }
 .nav-links a { font-size: 13px; }
 
@@ -131,6 +132,7 @@ h2 { line-height: 1.06; }
 }
 
 @media (max-width: 760px) {
+  .industrial-brand img { max-width: 210px; max-height: 34px; }
   .sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
   .sector-grid li { min-height: 72px; padding: 15px 14px 15px 36px; font-size: 13px; }
   .sector-grid li:before { left: 15px; width: 7px; height: 7px; }
